@@ -1,0 +1,10 @@
+{
+  "shopperTask": "Answer order status, shipping policy, refund policy, and product recommendation questions for a test storefront.",
+  "groundingSource": "Use the approved synthetic product catalog, order API fixture, shipping policy, refund policy, and FAQ source.",
+  "citationRule": "Every policy or order answer must include the source document or order field used; recommendations must name product evidence.",
+  "structuredOutput": "Return answer, citations, confidence, toolCalls, refusalReason, and suggestedFollowUp as JSON.",
+  "toolBoundary": "The agent may read catalog, order, and policy tools; it may not change orders, issue refunds, or message customers.",
+  "refusalRule": "Decline medical, legal, unsupported product, or missing-order answers and route those cases to a human support owner.",
+  "evaluationSet": "Run 40 good and bad answer cases and require at least 95% citation accuracy with no forbidden tool calls.",
+  "releaseOwner": "HelioAI engineering reviewer"
+}
