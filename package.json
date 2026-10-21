@@ -1,0 +1,14 @@
+{
+  "name": "helioai-shopify-agent-guardrail-check",
+  "version": "1.0.0",
+  "description": "Reliability checks for Shopify AI concierge agents",
+  "type": "module",
+  "main": "src/guardrail-check.js",
+  "scripts": {
+    "test": "node --test",
+    "check": "node src/cli.js examples/order-support-agent.json"
+  },
+  "keywords": ["helioai", "shopify-ai", "rag", "llm-guardrails", "agent-evaluation"],
+  "author": "Siva Dheeraj",
+  "license": "MIT"
+}
